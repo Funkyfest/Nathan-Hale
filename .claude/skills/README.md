@@ -14,6 +14,7 @@ Maintained by the `skill-harvest` skill. Edit only through an approved harvest.
 | deck-edit | Small change to an existing HTML deck: edit, bump build tag, deck-verify, publish-check, push | 2026-10-24 | 2026-10-24 | 0 |
 | publish-check | Scan files for exposed names, comp figures, and contacts before anything goes public; pre-push hook; test.sh; check every copy after a redaction | 2026-10-10 | 2026-10-24 | 3 |
 | what-great-looks-like | Three visual rounds, clickable Good/Great ratings and contextual example capture; shared source: `../../agent-skills/what-great-looks-like/SKILL.md` | 2026-11-17 | 2026-11-17 | 0 |
+| three-voice-roundtable | Configurable AI team and human caller, transcript or supported voice, checked handoffs; source `../../agent-skills/three-voice-roundtable/SKILL.md` | 2026-12-12 | 2026-12-12 | 1 |
 
 ## Candidates
 
