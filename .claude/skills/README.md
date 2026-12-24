@@ -14,11 +14,13 @@ Maintained by the `skill-harvest` skill. Edit only through an approved harvest.
 | deck-edit | Small change to an existing HTML deck: edit, bump build tag, deck-verify, publish-check, push | 2026-10-24 | 2026-10-24 | 0 |
 | publish-check | Scan files for exposed names, comp figures, and contacts before anything goes public; pre-push hook; test.sh; check every copy after a redaction | 2026-10-10 | 2026-10-24 | 3 |
 | what-great-looks-like | Three visual rounds, clickable Good/Great ratings and contextual example capture; shared source: `../../agent-skills/what-great-looks-like/SKILL.md` | 2026-11-17 | 2026-11-17 | 0 |
+| show-your-work | One-page end-of-run audit: deliverables with evidence, assumptions with confidence, status ledger (Verified / Executed / Blocked / Not done), approval gate, cost and provenance; renderer makes HTML, PDF, PNG; shared source: `../../agent-skills/show-your-work/SKILL.md` | 2026-12-23 | 2026-12-23 | 0 |
 
 ## Candidates
 
 One line each: date, what happened, why it might be a skill. Promote on second occurrence.
 
+- 2026-12-23: show-your-work added under agent-skills/ (one-page end-of-run audit). Generalizes the Dec 22 Track 2 sprint audit; Nathan chose it as the Fable burn job on Dec 23 and accepted the skill build.
 - 2026-11-22: nate-hale-eval added under agent-skills/ (operator playbook for the v6.1 r6 model and harness eval). Agreed by Claude, Codex and Grok; Nathan accepted the framework and the skill and approved this pull request.
 - 2026-10-25: Whole-task close. Nine successes from October 9 to 25 reviewed in one quiz; all covered by skills or rules on main. Nathan confirmed. Task closed.
 - 2026-10-24: Run the repo's checks before every push. Covered by deck-verify, publish-check, and the pre-push hook. Nathan confirmed.
