@@ -5,7 +5,7 @@ description: "Close any autonomous, overnight, scheduled, delegated or multi-ste
 
 # Show your work
 
-Shared source: `../../agent-skills/show-your-work/SKILL.md`. Read and follow that
+Shared source: `../../../agent-skills/show-your-work/SKILL.md`. Read and follow that
 file; this pointer exists so Claude Code loads the skill from this repo.
-Template: `../../agent-skills/show-your-work/templates/show_your_work.md`.
-Renderer: `python3 ../../agent-skills/show-your-work/scripts/render_audit.py show_your_work.md`.
+Template: `../../../agent-skills/show-your-work/templates/show_your_work.md`.
+Renderer: `python3 ../../../agent-skills/show-your-work/scripts/render_audit.py show_your_work.md`.
